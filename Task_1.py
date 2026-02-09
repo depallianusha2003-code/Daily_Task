@@ -1,0 +1,5 @@
+print("Anusha")
+print(20)
+print("python programming language")
+print("Name : Anusha","Age : 20","Language : python programming language")
+print("the sum of 2 and 3 is :",2+3)
